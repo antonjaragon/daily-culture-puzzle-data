@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "date": "2026-12-08",
+      "name": "Rosalind Franklin",
+      "kind": "person",
+      "year": 1920,
+      "continent": "Europe",
+      "field": "Science"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Statue of Liberty",
+      "kind": "monument",
+      "year": 1886,
+      "continent": "North America",
+      "field": "Architecture"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Johann Sebastian Bach",
+      "kind": "person",
+      "year": 1685,
+      "continent": "Europe",
+      "field": "Music"
+    },
+    {
+      "name": "Wangari Maathai",
+      "kind": "person",
+      "year": 1940,
+      "continent": "Africa",
+      "field": "Politics"
+    }
+  ]
+}
