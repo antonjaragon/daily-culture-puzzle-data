@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "date": "2026-12-01",
+      "name": "Nikola Tesla",
+      "kind": "person",
+      "year": 1856,
+      "continent": "Europe",
+      "field": "Technology"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "Paper",
+      "kind": "invention",
+      "year": 105,
+      "continent": "Asia",
+      "field": "Technology"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "Sydney Opera House",
+      "kind": "monument",
+      "year": 1973,
+      "continent": "Oceania",
+      "field": "Architecture"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Serena Williams",
+      "kind": "person",
+      "year": 1981,
+      "continent": "North America",
+      "field": "Sport"
+    },
+    {
+      "date": "2026-12-05",
+      "name": "Battle of Hastings",
+      "kind": "event",
+      "year": 1066,
+      "continent": "Europe",
+      "field": "Politics"
+    },
+    {
+      "date": "2026-12-06",
+      "name": "Email",
+      "kind": "invention",
+      "year": 1971,
+      "continent": "North America",
+      "field": "Technology"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "Jane Austen",
+      "kind": "person",
+      "year": 1775,
+      "continent": "Europe",
+      "field": "Literature"
+    },
+    {
       "date": "2026-12-08",
       "name": "Rosalind Franklin",
       "kind": "person",
@@ -25,11 +81,828 @@
       "field": "Music"
     },
     {
+      "date": "2026-12-11",
+      "name": "Burj Khalifa",
+      "kind": "monument",
+      "year": 2010,
+      "continent": "Asia",
+      "field": "Architecture"
+    },
+    {
+      "date": "2026-12-12",
+      "name": "Dynamite",
+      "kind": "invention",
+      "year": 1867,
+      "continent": "Europe",
+      "field": "Science"
+    },
+    {
+      "date": "2026-12-13",
+      "name": "First Super Bowl",
+      "kind": "event",
+      "year": 1967,
+      "continent": "North America",
+      "field": "Sport"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "Big Ben",
+      "kind": "monument",
+      "year": 1859,
+      "continent": "Europe",
+      "field": "Architecture"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Isabel Allende",
+      "kind": "person",
+      "year": 1942,
+      "continent": "South America",
+      "field": "Literature"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "Russian Revolution",
+      "kind": "event",
+      "year": 1917,
+      "continent": "Europe",
+      "field": "Politics"
+    },
+    {
+      "date": "2026-12-17",
+      "name": "Mount Rushmore",
+      "kind": "monument",
+      "year": 1941,
+      "continent": "North America",
+      "field": "Architecture"
+    },
+    {
+      "date": "2026-12-18",
+      "name": "Marco Polo",
+      "kind": "person",
+      "year": 1254,
+      "continent": "Europe",
+      "field": "Exploration"
+    },
+    {
+      "date": "2026-12-19",
+      "name": "Great Mosque of Djenné",
+      "kind": "monument",
+      "year": 1907,
+      "continent": "Africa",
+      "field": "Architecture"
+    },
+    {
+      "date": "2026-12-20",
+      "name": "Hot air balloon",
+      "kind": "invention",
+      "year": 1783,
+      "continent": "Europe",
+      "field": "Technology"
+    },
+    {
+      "date": "2026-12-21",
+      "name": "Opening of the Panama Canal",
+      "kind": "event",
+      "year": 1914,
+      "continent": "North America",
+      "field": "Technology"
+    },
+    {
+      "date": "2026-12-22",
+      "name": "Arc de Triomphe",
+      "kind": "monument",
+      "year": 1836,
+      "continent": "Europe",
+      "field": "Architecture"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Fela Kuti",
+      "kind": "person",
+      "year": 1938,
+      "continent": "Africa",
+      "field": "Music"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Brandenburg Gate",
+      "kind": "monument",
+      "year": 1791,
+      "continent": "Europe",
+      "field": "Architecture"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Sun Yat-sen",
+      "kind": "person",
+      "year": 1866,
+      "continent": "Asia",
+      "field": "Politics"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "X-rays",
+      "kind": "invention",
+      "year": 1895,
+      "continent": "Europe",
+      "field": "Science"
+    },
+    {
+      "date": "2026-12-27",
+      "name": "Forbidden City",
+      "kind": "monument",
+      "year": 1420,
+      "continent": "Asia",
+      "field": "Architecture"
+    },
+    {
+      "date": "2026-12-28",
+      "name": "James Cook",
+      "kind": "person",
+      "year": 1728,
+      "continent": "Europe",
+      "field": "Exploration"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "First ascent of Mount Everest",
+      "kind": "event",
+      "year": 1953,
+      "continent": "Asia",
+      "field": "Exploration"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Neil Armstrong",
+      "kind": "person",
+      "year": 1930,
+      "continent": "North America",
+      "field": "Exploration"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "Tower Bridge",
+      "kind": "monument",
+      "year": 1894,
+      "continent": "Europe",
+      "field": "Architecture"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Avicenna",
+      "kind": "person",
+      "year": 980,
+      "continent": "Asia",
+      "field": "Science"
+    },
+    {
+      "date": "2027-01-02",
+      "name": "CN Tower",
+      "kind": "monument",
+      "year": 1976,
+      "continent": "North America",
+      "field": "Architecture"
+    },
+    {
+      "date": "2027-01-03",
+      "name": "Yuri Gagarin",
+      "kind": "person",
+      "year": 1934,
+      "continent": "Europe",
+      "field": "Exploration"
+    },
+    {
+      "date": "2027-01-04",
+      "name": "Meiji Restoration",
+      "kind": "event",
+      "year": 1868,
+      "continent": "Asia",
+      "field": "Politics"
+    },
+    {
+      "date": "2027-01-05",
+      "name": "Roald Amundsen",
+      "kind": "person",
+      "year": 1872,
+      "continent": "Europe",
+      "field": "Exploration"
+    },
+    {
+      "date": "2027-01-06",
+      "name": "Christ the Redeemer",
+      "kind": "monument",
+      "year": 1931,
+      "continent": "South America",
+      "field": "Architecture"
+    },
+    {
+      "date": "2027-01-07",
+      "name": "Florence Nightingale",
+      "kind": "person",
+      "year": 1820,
+      "continent": "Europe",
+      "field": "Science"
+    },
+    {
+      "date": "2027-01-08",
+      "name": "Independence of Ghana",
+      "kind": "event",
+      "year": 1957,
+      "continent": "Africa",
+      "field": "Politics"
+    },
+    {
+      "date": "2027-01-09",
+      "name": "Ayrton Senna",
+      "kind": "person",
+      "year": 1960,
+      "continent": "South America",
+      "field": "Sport"
+    },
+    {
+      "date": "2027-01-10",
+      "name": "First Tour de France",
+      "kind": "event",
+      "year": 1903,
+      "continent": "Europe",
+      "field": "Sport"
+    },
+    {
+      "date": "2027-01-11",
+      "name": "Cathy Freeman",
+      "kind": "person",
+      "year": 1973,
+      "continent": "Oceania",
+      "field": "Sport"
+    },
+    {
+      "date": "2027-01-12",
+      "name": "Leaning Tower of Pisa",
+      "kind": "monument",
+      "year": 1372,
+      "continent": "Europe",
+      "field": "Architecture"
+    },
+    {
+      "date": "2027-01-13",
+      "name": "Mark Twain",
+      "kind": "person",
+      "year": 1835,
+      "continent": "North America",
+      "field": "Literature"
+    },
+    {
+      "date": "2027-01-14",
+      "name": "Daguerreotype",
+      "kind": "invention",
+      "year": 1839,
+      "continent": "Europe",
+      "field": "Arts"
+    },
+    {
+      "date": "2027-01-15",
+      "name": "Rabindranath Tagore",
+      "kind": "person",
+      "year": 1861,
+      "continent": "Asia",
+      "field": "Literature"
+    },
+    {
+      "date": "2027-01-16",
+      "name": "Battle of Waterloo",
+      "kind": "event",
+      "year": 1815,
+      "continent": "Europe",
+      "field": "Politics"
+    },
+    {
+      "date": "2027-01-17",
+      "name": "Haile Selassie",
+      "kind": "person",
+      "year": 1892,
+      "continent": "Africa",
+      "field": "Politics"
+    },
+    {
+      "date": "2027-01-18",
+      "name": "Periodic table",
+      "kind": "invention",
+      "year": 1869,
+      "continent": "Europe",
+      "field": "Science"
+    },
+    {
+      "date": "2027-01-19",
+      "name": "Heitor Villa-Lobos",
+      "kind": "person",
+      "year": 1887,
+      "continent": "South America",
+      "field": "Music"
+    },
+    {
+      "date": "2027-01-20",
+      "name": "Hagia Sophia",
+      "kind": "monument",
+      "year": 537,
+      "continent": "Europe",
+      "field": "Architecture"
+    },
+    {
+      "date": "2027-01-21",
+      "name": "Srinivasa Ramanujan",
+      "kind": "person",
+      "year": 1887,
+      "continent": "Asia",
+      "field": "Science"
+    },
+    {
+      "date": "2027-01-22",
+      "name": "Lewis and Clark Expedition",
+      "kind": "event",
+      "year": 1804,
+      "continent": "North America",
+      "field": "Exploration"
+    },
+    {
+      "date": "2027-01-23",
+      "name": "Vincent van Gogh",
+      "kind": "person",
+      "year": 1853,
+      "continent": "Europe",
+      "field": "Arts"
+    },
+    {
+      "date": "2027-01-24",
+      "name": "Insulin",
+      "kind": "invention",
+      "year": 1921,
+      "continent": "North America",
+      "field": "Science"
+    },
+    {
+      "date": "2027-01-25",
+      "name": "Dante Alighieri",
+      "kind": "person",
+      "year": 1265,
+      "continent": "Europe",
+      "field": "Literature"
+    },
+    {
+      "date": "2027-01-26",
+      "name": "US Declaration of Independence",
+      "kind": "event",
+      "year": 1776,
+      "continent": "North America",
+      "field": "Politics"
+    },
+    {
+      "date": "2027-01-27",
+      "name": "Rembrandt",
+      "kind": "person",
+      "year": 1606,
+      "continent": "Europe",
+      "field": "Arts"
+    },
+    {
+      "date": "2027-01-28",
+      "name": "Federation of Australia",
+      "kind": "event",
+      "year": 1901,
+      "continent": "Oceania",
+      "field": "Politics"
+    },
+    {
+      "date": "2027-01-29",
+      "name": "Thomas Edison",
+      "kind": "person",
+      "year": 1847,
+      "continent": "North America",
+      "field": "Technology"
+    },
+    {
+      "date": "2027-01-30",
+      "name": "Cinematograph",
+      "kind": "invention",
+      "year": 1895,
+      "continent": "Europe",
+      "field": "Arts"
+    },
+    {
+      "date": "2027-01-31",
+      "name": "Louis Armstrong",
+      "kind": "person",
+      "year": 1901,
+      "continent": "North America",
+      "field": "Music"
+    },
+    {
+      "date": "2027-02-01",
+      "name": "Treaty of Waitangi",
+      "kind": "event",
+      "year": 1840,
+      "continent": "Oceania",
+      "field": "Politics"
+    },
+    {
+      "date": "2027-02-02",
+      "name": "Miriam Makeba",
+      "kind": "person",
+      "year": 1932,
+      "continent": "Africa",
+      "field": "Music"
+    },
+    {
+      "date": "2027-02-03",
+      "name": "Transistor",
+      "kind": "invention",
+      "year": 1947,
+      "continent": "North America",
+      "field": "Technology"
+    },
+    {
+      "date": "2027-02-04",
+      "name": "Alan Turing",
+      "kind": "person",
+      "year": 1912,
+      "continent": "Europe",
+      "field": "Technology"
+    },
+    {
+      "date": "2027-02-05",
+      "name": "Golden Gate Bridge",
+      "kind": "monument",
+      "year": 1937,
+      "continent": "North America",
+      "field": "Architecture"
+    },
+    {
+      "date": "2027-02-06",
+      "name": "Napoleon Bonaparte",
+      "kind": "person",
+      "year": 1769,
+      "continent": "Europe",
+      "field": "Politics"
+    },
+    {
+      "date": "2027-02-07",
+      "name": "Discovery of Tutankhamun's tomb",
+      "kind": "event",
+      "year": 1922,
+      "continent": "Africa",
+      "field": "Exploration"
+    },
+    {
+      "date": "2027-02-08",
+      "name": "Immanuel Kant",
+      "kind": "person",
+      "year": 1724,
+      "continent": "Europe",
+      "field": "Philosophy"
+    },
+    {
+      "date": "2027-02-09",
+      "name": "Phonograph",
+      "kind": "invention",
+      "year": 1877,
+      "continent": "North America",
+      "field": "Technology"
+    },
+    {
+      "date": "2027-02-10",
+      "name": "Simone de Beauvoir",
+      "kind": "person",
+      "year": 1908,
+      "continent": "Europe",
+      "field": "Philosophy"
+    },
+    {
+      "date": "2027-02-11",
+      "name": "Lightning rod",
+      "kind": "invention",
+      "year": 1752,
+      "continent": "North America",
+      "field": "Science"
+    },
+    {
+      "date": "2027-02-12",
+      "name": "Edmund Hillary",
+      "kind": "person",
+      "year": 1919,
+      "continent": "Oceania",
+      "field": "Exploration"
+    },
+    {
+      "date": "2027-02-13",
+      "name": "Aspirin",
+      "kind": "invention",
+      "year": 1897,
+      "continent": "Europe",
+      "field": "Science"
+    },
+    {
+      "date": "2027-02-14",
+      "name": "Diego Rivera",
+      "kind": "person",
+      "year": 1886,
+      "continent": "North America",
+      "field": "Arts"
+    },
+    {
+      "date": "2027-02-15",
+      "name": "St. Basil's Cathedral",
+      "kind": "monument",
+      "year": 1561,
+      "continent": "Europe",
+      "field": "Architecture"
+    },
+    {
+      "date": "2027-02-16",
+      "name": "Katsushika Hokusai",
+      "kind": "person",
+      "year": 1760,
+      "continent": "Asia",
+      "field": "Arts"
+    },
+    {
+      "date": "2027-02-17",
+      "name": "Atomium",
+      "kind": "monument",
+      "year": 1958,
+      "continent": "Europe",
+      "field": "Architecture"
+    },
+    {
+      "date": "2027-02-18",
+      "name": "Usain Bolt",
+      "kind": "person",
+      "year": 1986,
+      "continent": "North America",
+      "field": "Sport"
+    },
+    {
+      "date": "2027-02-19",
+      "name": "Automobile",
+      "kind": "invention",
+      "year": 1886,
+      "continent": "Europe",
+      "field": "Technology"
+    },
+    {
+      "date": "2027-02-20",
+      "name": "Eva Perón",
+      "kind": "person",
+      "year": 1919,
+      "continent": "South America",
+      "field": "Politics"
+    },
+    {
+      "date": "2027-02-21",
+      "name": "Chernobyl disaster",
+      "kind": "event",
+      "year": 1986,
+      "continent": "Europe",
+      "field": "Science"
+    },
+    {
+      "date": "2027-02-22",
+      "name": "Akira Kurosawa",
+      "kind": "person",
+      "year": 1910,
+      "continent": "Asia",
+      "field": "Arts"
+    },
+    {
+      "date": "2027-02-23",
+      "name": "Empire State Building",
+      "kind": "monument",
+      "year": 1931,
+      "continent": "North America",
+      "field": "Architecture"
+    },
+    {
+      "date": "2027-02-24",
+      "name": "Stephen Hawking",
+      "kind": "person",
+      "year": 1942,
+      "continent": "Europe",
+      "field": "Science"
+    },
+    {
+      "date": "2027-02-25",
+      "name": "iPhone",
+      "kind": "invention",
+      "year": 2007,
+      "continent": "North America",
+      "field": "Technology"
+    },
+    {
+      "date": "2027-02-26",
+      "name": "Michelangelo",
+      "kind": "person",
+      "year": 1475,
+      "continent": "Europe",
+      "field": "Arts"
+    },
+    {
+      "date": "2027-02-27",
+      "name": "Abolition of slavery in Brazil",
+      "kind": "event",
+      "year": 1888,
+      "continent": "South America",
+      "field": "Politics"
+    },
+    {
+      "date": "2027-02-28",
+      "name": "Don Bradman",
+      "kind": "person",
+      "year": 1908,
+      "continent": "Oceania",
+      "field": "Sport"
+    },
+    {
+      "date": "2027-03-01",
+      "name": "Fall of Constantinople",
+      "kind": "event",
+      "year": 1453,
+      "continent": "Europe",
+      "field": "Politics"
+    },
+    {
+      "date": "2027-03-02",
+      "name": "Kwame Nkrumah",
+      "kind": "person",
+      "year": 1909,
+      "continent": "Africa",
+      "field": "Politics"
+    },
+    {
+      "date": "2027-03-03",
+      "name": "Signing of Magna Carta",
+      "kind": "event",
+      "year": 1215,
+      "continent": "Europe",
+      "field": "Politics"
+    },
+    {
+      "date": "2027-03-04",
+      "name": "Ella Fitzgerald",
+      "kind": "person",
+      "year": 1917,
+      "continent": "North America",
+      "field": "Music"
+    },
+    {
+      "date": "2027-03-05",
+      "name": "Launch of Sputnik 1",
+      "kind": "event",
+      "year": 1957,
+      "continent": "Asia",
+      "field": "Exploration"
+    },
+    {
+      "date": "2027-03-06",
+      "name": "Winston Churchill",
+      "kind": "person",
+      "year": 1874,
+      "continent": "Europe",
+      "field": "Politics"
+    },
+    {
+      "date": "2027-03-07",
+      "name": "Opening of the Suez Canal",
+      "kind": "event",
+      "year": 1869,
+      "continent": "Africa",
+      "field": "Technology"
+    },
+    {
+      "date": "2027-03-08",
+      "name": "Grace Hopper",
+      "kind": "person",
+      "year": 1906,
+      "continent": "North America",
+      "field": "Technology"
+    },
+    {
+      "date": "2027-03-09",
+      "name": "Seismoscope",
+      "kind": "invention",
+      "year": 132,
+      "continent": "Asia",
+      "field": "Science"
+    },
+    {
+      "date": "2027-03-10",
+      "name": "Abebe Bikila",
+      "kind": "person",
+      "year": 1932,
+      "continent": "Africa",
+      "field": "Sport"
+    },
+    {
+      "date": "2027-03-11",
+      "name": "Movable type",
+      "kind": "invention",
+      "year": 1040,
+      "continent": "Asia",
+      "field": "Technology"
+    },
+    {
+      "date": "2027-03-12",
+      "name": "Frédéric Chopin",
+      "kind": "person",
+      "year": 1810,
+      "continent": "Europe",
+      "field": "Music"
+    },
+    {
+      "date": "2027-03-13",
+      "name": "Diego Maradona",
+      "kind": "person",
+      "year": 1960,
+      "continent": "South America",
+      "field": "Sport"
+    },
+    {
+      "date": "2027-03-14",
+      "name": "Akbar the Great",
+      "kind": "person",
+      "year": 1542,
+      "continent": "Asia",
+      "field": "Politics"
+    },
+    {
+      "date": "2027-03-15",
+      "name": "Jorge Luis Borges",
+      "kind": "person",
+      "year": 1899,
+      "continent": "South America",
+      "field": "Literature"
+    },
+    {
+      "date": "2027-03-16",
+      "name": "Muhammad Ali",
+      "kind": "person",
+      "year": 1942,
+      "continent": "North America",
+      "field": "Sport"
+    },
+    {
+      "date": "2027-03-17",
       "name": "Wangari Maathai",
       "kind": "person",
       "year": 1940,
       "continent": "Africa",
       "field": "Politics"
+    },
+    {
+      "date": "2027-03-18",
+      "name": "Ibn Khaldun",
+      "kind": "person",
+      "year": 1332,
+      "continent": "Africa",
+      "field": "Philosophy"
+    },
+    {
+      "date": "2027-03-19",
+      "name": "Louis Pasteur",
+      "kind": "person",
+      "year": 1822,
+      "continent": "Europe",
+      "field": "Science"
+    },
+    {
+      "date": "2027-03-20",
+      "name": "René Descartes",
+      "kind": "person",
+      "year": 1596,
+      "continent": "Europe",
+      "field": "Philosophy"
+    },
+    {
+      "date": "2027-03-21",
+      "name": "Pablo Neruda",
+      "kind": "person",
+      "year": 1904,
+      "continent": "South America",
+      "field": "Literature"
+    },
+    {
+      "date": "2027-03-22",
+      "name": "Leo Tolstoy",
+      "kind": "person",
+      "year": 1828,
+      "continent": "Europe",
+      "field": "Literature"
+    },
+    {
+      "date": "2027-03-23",
+      "name": "Chinua Achebe",
+      "kind": "person",
+      "year": 1930,
+      "continent": "Africa",
+      "field": "Literature"
     }
   ]
 }
